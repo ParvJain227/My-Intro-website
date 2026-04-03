@@ -9,7 +9,7 @@ The assignment is available [here](https://arihant25.github.io/iss-s26-a2/).
 # Course Project
 
 **1. Name & Roll Number:** Parv Jain (2025101121)
-**9. Live URL:**  https://web.iiit.ac.in/~parv.jain/
+**Live URL:**  https://web.iiit.ac.in/~parv.jain/
 **Topic of my Site:** Minecraft
 
 ---
