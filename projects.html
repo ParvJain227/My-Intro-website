@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="projectspage">
+  <header>
+    <nav class="navbar">
+      <ul class="navlinks">
+        <li><a href="index.html" class="btn">Home</a></li>
+        <li><a href="about.html" class="btn">About</a></li>
+        <li><a href="projects.html" class="btn active" aria-current="page">Projects</a></li>
+        <li><a href="contact.html" class="btn">Contact</a></li>
+      </ul>
+      <button id="themebtn" class="btn">Night Mode</button>
+    </nav>
+  </header>
+  <main>
+    <section class="stuff">
+      <h1 class="pagetitle">My Inventory</h1>
+      <div class="filterbar">
+        <button class="btn filterbtn active" data-tag="all">All</button>
+        <button class="btn filterbtn" data-tag="twixt">TwixT</button>
+        <button class="btn filterbtn" data-tag="cunplugged">C Unplugged</button>
+        <button class="btn filterbtn" data-tag="iot">IoT Water Level Finder</button>
+      </div>
+      <div class="projectsgrid" id="projlist">
+       <article class="projectcard" data-tags="twixt">
+   <h2>TwixT Game</h2>
+          <p>For my C programming project,I built a fully playable,interactive terminal version of the classic game TwixT.The underlying logic was a massive challenge for this project.The game requires players to connect pegs using exact "knight's moves," and those connections are strictly forbidden from crossing each other.Since the number of connections on the board constantly grows and changes,I couldn't rely on fixed arrays,instead,I implemented dynamic linked lists to manage and track every active line in real-time.To prevent illegal moves,I wrote geometric algorithms that calculate line intersections and slopes.Finally,to figure out when someone actually wins,I implemented a Depth-First Search (DFS) algorithm.After every single turn,it treats the board like a massive graph,going through the connections to see if a player successfully built a continuous path from one side of the 24x24 grid to the other.
+  in the end a really smooth game was made where the player just types in coordinates,and the C code writes the game down on the terminal! I would implement a better memory management system to clean up the linked lists more efficiently when lines are removed</p>
+          <div class="taglist"><span class="tag"></span></div>
+        </article>
+        <article class="projectcard" data-tags="cunplugged">
+          <h2>C Unplugged</h2>
+          <p>C Unplugged is a text-based music player I built completely in C.It doesn't actually play real audio,while making the project,i learnt complex file handling in C,linked list in C and other complex C coding skills.It acts just like a real music app,letting you browse a library of 20 or more songs,create your own custom albums,and build playlists.Behind the scenes,I had to build custom lists to keep track of all the songs.The playlist feature,which connects the songs in an infinite loop so you can skip forward and backward as much as you want without the program crashing.I also made sure the code actually remembers your songs.Your custom albums are saved directly to text files,so they are still there the next time you open the program.It even keeps a hidden text log of every action you take(like what songs you played and when). </p>
+          <a href="https://github.com/ParvJain2207/C-unplugged">Github Repo of the project.</a>
+          <div class="taglist"><span class="tag"></span></div>
+        </article>
+        <article class="projectcard" data-tags="iot">
+          <h2>IoT Water Level Finder project</h2>
+          <p>For my IoT class,I built a smart water level monitor using an ESP32.It basically measures how much water is in a container.I used an ultrasonic sensor to measure the distance to the water's surface,but I also added an IR sensor to act as a failsafe, it checks to make sure the bottle is actually there before the system even bothers taking a reading.Ultrasonic sensors can sometimes give messy or noisy readings,so I dropped a physical analog water level sensor into the bottle to act as a reliable baseline.As I filled the bottle,I compared the readings from both sensors and used linear regression to calibrate the ultrasonic sensor against the physical one.Once the readings were tuned and accurate,the ESP32 connected to the Wi-Fi and pushed all the data to a remote server using HTTP,letting me monitor the water levels from anywhere.</p>
+          <a href="https://drive.google.com/file/d/1Bc95kYuziqglj1q6VcJwbYYw7IPDxKzE/view">Link for the project question statement.</a>
+          <div class="taglist"><span class="tag"></span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footerinner">
+      <p>Built by <strong>Parv Jain</strong></p>
+    </div>
+  </footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
