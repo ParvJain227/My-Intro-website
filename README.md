@@ -17,7 +17,7 @@ The assignment is available [here](https://arihant25.github.io/iss-s26-a2/).
 ## 1. Feature Choices & Implementations(Group A & B)
 
 **Group A: A1 Filterable & Bookmarkable Project Index**
-For the data management feature,I built the multi-tag filter on the Projects page.I wanted to make sure that if someone clicked a few filters and refreshed the page(or copied the link to send to someone),the filters wouldn't reset.To handle this,my JS uses the History API(`history.pushState`)to put the active tags into the URL as strings (like `?tags=cunplugged,twixt,iot`).When the page loads,the script checks the URL for those parameters and automatically rebuilds the correct state.
+For the data management feature,I built the multi-tag filter on the Projects page.I wanted to make sure that if someone clicked a few filters and refreshed the page(or copied the link to send to someone),the filters wouldn't reset.To handle this,my JS uses the History API(`history.pushState`)to put the active tags into the URL as strings query (like `?tags=cunplugged,twixt,iot`).When the page loads,the script checks the URL for those parameters and automatically rebuilds the correct state.
 
 **Group B: B2 Collapsible Timeline with Event Delegation**
 For the DOM,I chose the interactive academic timeline on the About page.To make it efficient,I used event delegation ,instead of attaching six different event listeners to every single timeline item,there is just one listener on the parent `<ul>` container that figures out what was clicked using `event.target`.For the opening animation,I used the CSS `max-height` transition to get a smooth sliding effect.The JS also dynamically toggles the `aria-expanded` attributes.
@@ -36,13 +36,13 @@ For the DOM,I chose the interactive academic timeline on the About page.To make 
 ## 3. Animation Justifications
 
 **1. Hero Entrance Sequence (`@keyframes dropIn`)**
-* **What it communicates:** I added a drop-in animation to the homepage header.Instead of everything flashing onto the screen at once,the title,subtitle,and button fall in one after the other.This naturally pulls the user's eyes down the screen in the correct reading order.The falling effect also looks a bit like blocks "spawning" into the game,which adds to the Minecraft-like feel.
+* **What it does:** I added a drop-in animation to the homepage header.Instead of everything flashing onto the screen at once,the title,subtitle,and button fall in one after the other.This naturally pulls the user's eyes down the screen in the correct reading order.The falling effect also looks a bit like blocks "spawning" into the game,which adds to the Minecraft-like feel.
 
 **2. Scroll-Triggered Reveal (Intersection Observer)**
-* **What it communicates:** I used this on the "Current Skills" section so the boxes only fade in when the user scrolls down to them.This helps guide attention.
+* **What it does:** I used this on the "Current Skills" section so the boxes only fade in when the user scrolls down to them.This helps guide attention.
 
 **3. Button Hover Micro-Interaction (`ease-in-out` transition)**
-* **What it communicates:** Instead of a default,instant color swap,I used a custom `ease-in-out` transition for the transform and box-shadow properties on hover.Thisgives the buttons a smooth,feel—like pushing a minecraft button, rather than just clicking a link.
+* **What it does:** Instead of a default,instant color swap,I used a custom `ease-in-out` transition for the transform and box-shadow properties on hover.Thisgives the buttons a smooth,feel—like pushing a minecraft button, rather than just clicking a link.
 
 ---
 
